@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Link syarat & privasi
   termsLink?.addEventListener('click', (e) => {
     e.preventDefault();
-    showStatus('Syarat Layanan: Keanggotaan Koperasi tunduk pada AD/ART Koperasi Tani Makmur.');
+    showStatus('Syarat Layanan: Keanggotaan Koperasi tunduk pada AD/ART Koperasi Kumies.');
   });
 
   privacyLink?.addEventListener('click', (e) => {

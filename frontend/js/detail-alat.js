@@ -108,7 +108,7 @@ function renderRentalDescription() {
   if (!descEl) return;
 
   const shortDesc = `${currentRental.power} • Kapasitas: ${currentRental.capacity}. ${currentRental.description}`;
-  const fullDesc = `${shortDesc} Unit alat dan mesin pertanian ini dirawat berkala oleh tim teknisi mekanik Koperasi Tani Makmur. Siap beroperasi di berbagai kontur lahan sawah maupun ladang kering, memberikan hasil olah tanah dan perawatan panen yang lebih cepat, efisien, dan menekan biaya produksi hingga 40%.`;
+  const fullDesc = `${shortDesc} Unit alat dan mesin pertanian ini dirawat berkala oleh tim teknisi mekanik Koperasi Kumies. Siap beroperasi di berbagai kontur lahan sawah maupun ladang kering, memberikan hasil olah tanah dan perawatan panen yang lebih cepat, efisien, dan menekan biaya produksi hingga 40%.`;
 
   if (isRentalDescExpanded) {
     descEl.textContent = fullDesc;

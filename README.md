@@ -1,4 +1,4 @@
-# koprasi-template
+# KUMIES
 Fitur :
 - cart
 - dashboard-petani

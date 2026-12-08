@@ -108,7 +108,7 @@ function renderDescription() {
   const toggleBtn = document.getElementById('btnToggleDesc');
   if (!descEl) return;
 
-  const fullText = `${currentProduct.description} Komoditas ini dirawat secara presisi dengan pupuk organik binaan Koperasi Tani Makmur oleh ${currentProduct.farmer}. Hasil panen telah lolos uji laboratorium bebas pestisida kimia sintetis, menjamin kesegaran dan cita rasa alami terbaik untuk kebutuhan konsumsi harian keluarga Anda.`;
+  const fullText = `${currentProduct.description} Komoditas ini dirawat secara presisi dengan pupuk organik binaan Koperasi Kumies oleh ${currentProduct.farmer}. Hasil panen telah lolos uji laboratorium bebas pestisida kimia sintetis, menjamin kesegaran dan cita rasa alami terbaik untuk kebutuhan konsumsi harian keluarga Anda.`;
 
   if (isDescExpanded) {
     descEl.textContent = fullText;
