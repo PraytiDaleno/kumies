@@ -22,7 +22,7 @@ function initUserProfile() {
 
   if (userRole === 'petani') {
     if (nameEl) nameEl.textContent = 'Pak Joko Sastro';
-    if (roleEl) roleEl.textContent = 'Petani Mitra Koperasi';
+    if (roleEl) roleEl.textContent = 'Petani Mitra Koperasi Kumies';
     if (avatarEl) {
       avatarEl.innerHTML = `🌾`;
       avatarEl.style.background = '#15803D';
@@ -51,7 +51,7 @@ function populatePersonalForm() {
     if (emailInput) emailInput.value = 'pak.joko@koperasitani.id';
     if (phoneInput) phoneInput.value = '+62 812-9876-5432';
     if (addressInput) addressInput.value = 'Blok Lahan C-12, Desa Sukamaju';
-    if (roleInput) roleInput.value = 'Petani Mitra Koperasi';
+    if (roleInput) roleInput.value = 'Petani Mitra Koperasi Kumies';
   } else {
     if (nameInput) nameInput.value = 'Anzhela Pozharum';
     if (emailInput) emailInput.value = 'anzhela.pozharum@gmail.com';

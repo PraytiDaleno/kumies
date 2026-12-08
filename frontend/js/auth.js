@@ -34,7 +34,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   const updateAuthView = () => {
     if (isRegisterMode) {
-      authHeading.textContent = 'Buat akun Koperasi';
+      authHeading.textContent = 'Buat akun Koperasi Kumies';
       toggleRegisterBtn.textContent = 'Sudah punya akun? Masuk';
       submitAuthBtn.textContent = usePasswordMode ? 'Daftar sekarang' : 'Kirim tautan daftar';
       passwordInput.setAttribute('autocomplete', 'new-password');
@@ -102,13 +102,13 @@ document.addEventListener('DOMContentLoaded', () => {
       const role = btn.getAttribute('data-sso-role');
       if (role === 'petani') {
         localStorage.setItem('koperasi_role', 'petani');
-        showStatus('Berhasil terhubung via SSO Koperasi sebagai Petani Mitra. Mengalihkan ke Dashboard...');
+        showStatus('Berhasil terhubung via SSO Koperasi Kumies sebagai Petani Mitra. Mengalihkan ke Dashboard...');
         setTimeout(() => {
           window.location.href = redirectTarget || 'dashboard-petani.html';
         }, 700);
       } else {
         localStorage.setItem('koperasi_role', 'pembeli');
-        showStatus('Berhasil terhubung via SSO Koperasi sebagai Pembeli. Mengalihkan...');
+        showStatus('Berhasil terhubung via SSO Koperasi Kumies sebagai Pembeli. Mengalihkan...');
         setTimeout(() => {
           window.location.href = redirectTarget || 'toko.html';
         }, 700);
@@ -119,7 +119,7 @@ document.addEventListener('DOMContentLoaded', () => {
   // Link syarat & privasi
   termsLink?.addEventListener('click', (e) => {
     e.preventDefault();
-    showStatus('Syarat Layanan: Keanggotaan Koperasi tunduk pada AD/ART Koperasi Kumies.');
+    showStatus('Syarat Layanan: Keanggotaan Koperasi Kumies tunduk pada AD/ART yang berlaku.');
   });
 
   privacyLink?.addEventListener('click', (e) => {
@@ -154,7 +154,7 @@ document.addEventListener('DOMContentLoaded', () => {
       }, 700);
     } else {
       localStorage.setItem('koperasi_role', 'pembeli');
-      showStatus('Berhasil masuk ke akun Pembeli. Mengalihkan ke Toko Online Koperasi...');
+      showStatus('Berhasil masuk ke akun Pembeli. Mengalihkan ke Toko Online Koperasi Kumies...');
       setTimeout(() => {
         window.location.href = redirectTarget || 'toko.html';
       }, 700);

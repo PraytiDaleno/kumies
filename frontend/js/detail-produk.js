@@ -29,7 +29,7 @@ function loadProductDetail() {
   if (!currentProduct) return;
 
   // Title & Breadcrumb
-  document.title = `${currentProduct.name} - Koperasi Tani`;
+  document.title = `${currentProduct.name} - Koperasi Kumies`;
   const catBreadcrumb = document.getElementById('productCategoryBreadcrumb');
   if (catBreadcrumb) catBreadcrumb.textContent = currentProduct.categoryName || 'Hasil Tani';
 

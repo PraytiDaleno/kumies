@@ -280,7 +280,7 @@ function renderCurrentOrders() {
       container.innerHTML = `
         <div class="orders-empty-box">
           <h3>Tidak Ada Riwayat Sewa Alat</h3>
-          <p>Belum ada pengajuan sewa alsintan untuk status ini. Koperasi menyediakan traktor, drone sprayer, mesin pompa irigasi, dan power thresher dengan tarif bersubsidi.</p>
+          <p>Belum ada pengajuan sewa alsintan untuk status ini. Koperasi Kumies menyediakan traktor, drone sprayer, mesin pompa irigasi, dan power thresher dengan tarif bersubsidi.</p>
           <a href="sewa.html" class="btn-order-reorder" style="display: inline-block;">Lihat Katalog Sewa Alsintan</a>
         </div>
       `;
@@ -319,7 +319,7 @@ function renderStoreOrderCard(order) {
     </div>
   `).join('');
 
-  const waMsg = encodeURIComponent(`Halo Admin Koperasi, saya ingin konfirmasi status pesanan belanja saya dengan nomor ${order.id}.`);
+  const waMsg = encodeURIComponent(`Halo Admin Koperasi Kumies, saya ingin konfirmasi status pesanan belanja saya dengan nomor ${order.id}.`);
 
   return `
     <div class="order-card">
@@ -369,7 +369,7 @@ function renderRentalOrderCard(order) {
     statusClass = 'selesai';
   }
 
-  const waMsg = encodeURIComponent(`Halo Admin Alsintan Koperasi, saya ingin konfirmasi permohonan sewa alat ${order.unitName} dengan nomor registrasi ${order.id}.`);
+  const waMsg = encodeURIComponent(`Halo Admin Alsintan Koperasi Kumies, saya ingin konfirmasi permohonan sewa alat ${order.unitName} dengan nomor registrasi ${order.id}.`);
 
   return `
     <div class="order-card">

@@ -29,7 +29,7 @@ function loadRentalDetail() {
   if (!currentRental) return;
 
   // Title & Breadcrumbs
-  document.title = `${currentRental.name} - Sewa Alsintan Koperasi`;
+  document.title = `${currentRental.name} - Sewa Alsintan Koperasi Kumies`;
   const catBreadcrumb = document.getElementById('rentalCategoryBreadcrumb');
   if (catBreadcrumb) catBreadcrumb.textContent = currentRental.categoryName || 'Alsintan Koperasi';
 
